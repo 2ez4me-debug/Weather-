@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="weather.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🌤️ Weather Forecast</h1>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <button id="locationBtn">📍 Get Current Location</button>
+
+    <div class="weather-card" id="weatherInfo">
+      <h2 id="cityName"></h2>
+      <div class="icon-temp">
+        <img id="weatherIcon" src="" alt="Weather Icon" />
+        <p id="temp"></p>
+      </div>
+      <p id="description"></p>
+      <div class="extra-info">
+        <p>💧 Humidity: <span id="humidity"></span>%</p>
+        <p>🌬️ Wind: <span id="wind"></span> km/h</p>
+      </div>
+    </div>
+  </div>
+  <script src="weather.js"></script>
+</body>
+</html>
